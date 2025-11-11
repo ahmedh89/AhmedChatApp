@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+            <Company>Ahmed Hassan</Company>
+<Authors>Ahmed Hassan</Authors>
+<RootNamespace>SignalRChatAhmed</RootNamespace>
+<AssemblyName>SignalRChatAhmed</AssemblyName>
+<TargetFramework>net9.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    </ItemGroup>
+
+</Project>
+
